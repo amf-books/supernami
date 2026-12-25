@@ -3,115 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Supernami Band 1: Vorlagen zum Ausdrucken</title>
-<meta name="description" content="Kopiervorlagen für Eltern zum Buch „Supernami und der Zuckerschock von London“.">
-<link rel="icon" href="bilder/logo.png">
+<title>Supernami: Vorlagen zum Ausdrucken</title>
+<meta name="description" content="Kopiervorlagen für Eltern zu den Supernami-Büchern.">
+<link rel="icon" href="band-1/bilder/logo.png">
 <style>
-@font-face{font-family:Bangers;src:url(schriften/Bangers-Regular.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Andika;src:url(schriften/Andika-Regular.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Andika;font-weight:700;src:url(schriften/Andika-Bold.woff2) format("woff2");font-display:swap}
-:root{--blau:#0b4a94;--nacht:#0d1626;--gold:#fbb917;--creme:#fef8e7;--text:#1b2230;--rot:#c9271b}
+@font-face{font-family:Bangers;src:url(band-1/schriften/Bangers-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Andika;src:url(band-1/schriften/Andika-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Andika;font-weight:700;src:url(band-1/schriften/Andika-Bold.woff2) format("woff2");font-display:swap}
 *{box-sizing:border-box}
 html{color-scheme:light;-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--text);font:1.0625rem/1.55 Andika,sans-serif}
-a{color:var(--blau)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-h1,h2{font-family:Bangers,Andika,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.1;text-wrap:balance}
-h2{color:var(--blau);font-size:1.9rem;margin:0 0 .5rem}
-h3{font-size:1.125rem;line-height:1.3;margin:0}
-p{margin:0 0 1rem}
-.breite{max-width:40rem;margin:0 auto;padding-inline:1rem}
-header{background:var(--nacht)}
-.bild{position:relative;max-width:40rem;margin:0 auto;overflow:hidden}
-.bild img{display:block;width:100%;height:auto}
-h1{position:absolute;inset:4% 0 auto;margin:0;text-align:center;color:#fff}
-h1 b{display:block;font-weight:400;font-size:clamp(3.6rem,19.5vw,7.6rem);line-height:1;text-shadow:3px 4px 0 #071a4a,0 0 14px #071a4a}
-h1 span{display:block;font-size:clamp(1.1rem,5.6vw,2.2rem);color:#ff8fb3;text-shadow:2px 2px 0 #071a4a,0 0 10px #071a4a}
-.start{padding-block:1.5rem 2.25rem}
-.start h2{font-size:2.1rem}
-.knopf{display:flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.6rem 1rem;border-radius:.75rem;font-weight:700;text-align:center;text-decoration:none;border:3px solid var(--blau);color:var(--blau);background:#fff}
-.knopf.haupt{background:var(--gold);color:#10203c}
-.knopf:active{transform:translateY(2px)}
-.knopf+.knopf{margin-top:.75rem}
-.klein{font-size:.9375rem;margin:.75rem 0 0}
-.band{background:var(--creme);border-block:3px solid var(--blau);padding-block:2rem}
-.liste{list-style:none;margin:1.25rem 0 0;padding:0}
-.liste li{display:grid;grid-template-columns:6.25rem 1fr;gap:1rem;padding-block:1.25rem;border-top:2px solid var(--gold)}
-.liste img{display:block;width:100%;height:auto;border:1px solid #b9c3d2;background:#fff}
-.liste p{margin:.25rem 0 .75rem;font-size:1rem}
-.liste .knopf{min-height:3rem;border-width:2px;padding-block:.35rem}
-.hilfe{padding-block:2rem}
-details{border-bottom:2px solid #d9e0ea}
-summary{padding:.9rem 0;font-weight:700;cursor:pointer}
-ol{margin:0 0 1rem;padding-left:1.4rem}
-li+li{margin-top:.25rem}
-.sicher{border:2px solid var(--rot);border-radius:.75rem;padding:1rem;margin-top:1.75rem}
-.sicher p{margin:0}
-footer{background:var(--nacht);color:#e6ebf3;padding-block:2rem;font-size:.9375rem}
-footer a{color:var(--gold)}
-footer h2{color:#fff;font-size:1.4rem}
-footer p:last-child{margin:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#fef8e7;color:#1b2230;font:1.0625rem/1.55 Andika,sans-serif}
+header{background:#0d1626;color:#fff;padding:2rem 1rem;text-align:center}
+h1,h2{font-family:Bangers,Andika,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(3.4rem,18vw,6rem);line-height:1}
+header p{margin:.5rem 0 0}
+main{flex:1;width:100%;max-width:40rem;margin:0 auto;padding:1.5rem 1rem 2.5rem}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem}
+.band{display:block;background:#fff;border:3px solid #0b4a94;border-radius:.75rem;overflow:hidden;color:inherit;text-decoration:none}
+.band:focus-visible,footer a:focus-visible{outline:3px solid #fbb917;outline-offset:3px}
+.band img{display:block;width:100%;height:14rem;object-fit:cover;object-position:50% 38%}
+.band div{padding:1rem}
+.band h2{color:#0b4a94;font-size:1.7rem}
+.band span{display:flex;align-items:center;justify-content:center;min-height:3.25rem;margin-top:.9rem;border-radius:.6rem;background:#fbb917;color:#10203c;font-weight:700}
+footer{background:#0d1626;color:#e6ebf3;padding:1.5rem 1rem;text-align:center;font-size:.9375rem}
+footer a{color:#fbb917}
 </style>
 </head>
 <body>
 <header>
-  <div class="bild">
-    <img src="bilder/titelbild.jpg" width="1280" height="1396" alt="Supernami steht mit Lizzy und Minh im Regen über den Dächern von London.">
-    <h1><b>Supernami</b> <span>und der Zuckerschock von London</span></h1>
-  </div>
+  <h1>Supernami</h1>
+  <p>Vorlagen für Eltern zum Ausdrucken</p>
 </header>
-
 <main>
-  <section class="start breite">
-    <h2>Vorlagen für Eltern</h2>
-    <p>Hier drucken Sie alles für die 5&nbsp;Schnitzeljagden aus Band&nbsp;1. Kinder bitte nicht spicken lassen!</p>
-    <a class="knopf haupt" href="pdf/alle-vorlagen-farbe.pdf">Alle 6 Seiten in Farbe öffnen</a>
-    <a class="knopf" href="pdf/alle-vorlagen-schwarzweiss.pdf">Alle 6 Seiten in Schwarzweiß öffnen</a>
-    <p class="klein">PDF, A4. <a href="#drucken">So drucken Sie vom Handy</a></p>
-  </section>
-
-  <section class="band">
-    <div class="breite">
-      <h2>Einzeln drucken</h2>
-      <p>Verstecken Sie die Karten, kurz bevor Ihr Kind die Buchseite erreicht.</p>
-      <ul class="liste">
-        <li><img src="bilder/1-kristallkarten.jpg" width="496" height="702" alt="" loading="lazy">
-          <div><h3>1 · Das Funkelbasis-Passwort</h3><p>Buchseite 45. 6&nbsp;Kristallkarten, alle in einem Raum verstecken.</p><a class="knopf" href="pdf/1-kristallkarten.pdf" aria-label="Kristallkarten öffnen">PDF öffnen</a></div></li>
-        <li><img src="bilder/2-zeugenkarten.jpg" width="496" height="702" alt="" loading="lazy">
-          <div><h3>2 · Die Zeugenaussagen</h3><p>Buchseite 55. 4&nbsp;Zeugenkarten, in verschiedenen Räumen verstecken.</p><a class="knopf" href="pdf/2-zeugenkarten.pdf" aria-label="Zeugenkarten öffnen">PDF öffnen</a></div></li>
-        <li><img src="bilder/3-4-zettel-und-stationskarten.jpg" width="496" height="702" alt="" loading="lazy">
-          <div><h3>3 · Der Zettel im Bücherregal<br>4 · Der U-Bahn-Code</h3><p>Buchseite 65: 1&nbsp;Zettel, zwischen zwei Bücher stecken. Buchseite 90: 6&nbsp;Stationskarten, Reihenfolge egal.</p><a class="knopf" href="pdf/3-4-zettel-und-stationskarten.pdf" aria-label="Zettel und Stationskarten öffnen">PDF öffnen</a></div></li>
-        <li><img src="bilder/5-herz-spur.jpg" width="496" height="702" alt="" loading="lazy">
-          <div><h3>5 · Die Herz-Spur</h3><p>Buchseite 119. 12&nbsp;Herzen als Spur zur Medaille legen.</p><a class="knopf" href="pdf/5-herz-spur.pdf" aria-label="Herz-Spur öffnen">PDF öffnen</a></div></li>
-        <li><img src="bilder/5-heldenmedaille.jpg" width="496" height="702" alt="" loading="lazy">
-          <div><h3>5 · Die Heldenmedaille</h3><p>Buchseite 119. Am Ende der Herz-Spur verstecken. Anleitung: Buchseite 125.</p><a class="knopf" href="pdf/5-heldenmedaille.pdf" aria-label="Heldenmedaille öffnen">PDF öffnen</a></div></li>
-        <li><img src="bilder/urkunde.jpg" width="496" height="702" alt="" loading="lazy">
-          <div><h3>Die Urkunde</h3><p>Für die Wand, für Geschwister und für Freunde.</p><a class="knopf" href="pdf/urkunde.pdf" aria-label="Urkunde öffnen">PDF öffnen</a></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="hilfe breite" id="drucken">
-    <h2>So drucken Sie vom Handy</h2>
-    <p>Handy und Drucker müssen im selben WLAN sein.</p>
-    <details><summary>iPhone und iPad</summary>
-      <ol><li>PDF öffnen.</li><li>Auf das Teilen-Zeichen tippen (Viereck mit Pfeil nach oben).</li><li>„Drucken“ wählen.</li></ol></details>
-    <details><summary>Android</summary>
-      <ol><li>PDF öffnen.</li><li>Auf die drei Punkte oder „Teilen“ tippen.</li><li>„Drucken“ wählen.</li></ol></details>
-    <details><summary>Kein Drucker zu Hause?</summary>
-      <p>Speichern Sie das PDF und drucken Sie es im Copyshop. Oder schreiben Sie die Karten einfach ab.</p></details>
-    <div class="sicher"><p><strong>Sicherheit:</strong> Bitte nichts an Herd, Steckdosen, Fenstern, Treppen oder im Medikamentenschrank verstecken. Draußen nur mit Aufsicht. Medaille und Band gehören nicht in die Hände von Kindern unter drei Jahren.</p></div>
-  </section>
+  <ul>
+    <li><a class="band" href="band-1/"><img src="band-1/bilder/titelbild.jpg" width="1280" height="1396" alt=""><div><h2>Band 1: Der Zuckerschock von London</h2><span>Zu den Vorlagen</span></div></a></li>
+    <!-- Naechster Band: Ordner band-2 anlegen und diese Zeile kopieren. -->
+  </ul>
 </main>
-
-<footer>
-  <div class="breite">
-    <h2 id="impressum">Impressum</h2>
-    <p>Anne &amp; Michael Ferrec<br>Wandsbeker Königstraße 35, 22041 Hamburg<br>E-Mail: <a href="mailto:amf-books@protonmail.com">amf-books@protonmail.com</a></p>
-    <h2 id="datenschutz">Datenschutz</h2>
-    <p>Diese Seite nutzt keine Cookies und keine Werbung. Sie liegt bei GitHub Pages (GitHub Inc., USA). GitHub speichert beim Aufruf Ihre IP-Adresse, um die Seite sicher auszuliefern. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
-    <p>© 2027 Anne &amp; Michael Ferrec. Die Vorlagen dürfen Sie für den privaten Gebrauch ausdrucken.</p>
-  </div>
-</footer>
+<footer><a href="band-1/#impressum">Impressum</a> · <a href="band-1/#datenschutz">Datenschutz</a></footer>
 </body>
 </html>
